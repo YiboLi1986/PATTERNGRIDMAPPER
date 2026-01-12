@@ -1,0 +1,53 @@
+{
+  "created_at": "2025-10-05T19:41:12",
+  "feature_order": [
+    "alcohol",
+    "density",
+    "residual sugar",
+    "pH"
+  ],
+  "signatures": {
+    "d3-3-3-3": {
+      "signature": "d3-3-3-3",
+      "dividers": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "n_rows": 4898,
+      "n_non_empty_cells": 9,
+      "covered": 4891,
+      "coverage_ratio": 0.9985708452429564,
+      "max_count": 1496
+    },
+    "d5-5-5-5": {
+      "signature": "d5-5-5-5",
+      "dividers": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "n_rows": 4898,
+      "n_non_empty_cells": 48,
+      "covered": 4886,
+      "coverage_ratio": 0.9975500204164965,
+      "max_count": 735
+    },
+    "d7-7-7-7": {
+      "signature": "d7-7-7-7",
+      "dividers": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "n_rows": 4898,
+      "n_non_empty_cells": 86,
+      "covered": 4847,
+      "coverage_ratio": 0.9895875867701103,
+      "max_count": 317
+    }
+  }
+}
